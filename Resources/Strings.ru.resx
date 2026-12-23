@@ -109,6 +109,12 @@
   <data name="Tab_Classes" xml:space="preserve">
     <value>Классы</value>
   </data>
+  <data name="Tab_Containers" xml:space="preserve">
+    <value>Контейнеры</value>
+  </data>
+  <data name="Tab_Locations" xml:space="preserve">
+    <value>Локации</value>
+  </data>
 
   <!-- Settings Panel -->
   <data name="Settings_Title" xml:space="preserve">
@@ -283,6 +289,9 @@
   </data>
   <data name="Header_Override" xml:space="preserve">
     <value>Переопределить</value>
+  </data>
+  <data name="Header_Type" xml:space="preserve">
+    <value>Тип</value>
   </data>
 
   <!-- Armor Patch View -->
@@ -487,6 +496,12 @@
   </data>
   <data name="Distribution_AddSelectedClasses" xml:space="preserve">
     <value>Добавить выбранные классы</value>
+  </data>
+  <data name="Distribution_Locations" xml:space="preserve">
+    <value>Локации:</value>
+  </data>
+  <data name="Distribution_AddSelectedLocations" xml:space="preserve">
+    <value>Добавить выбранные локации в запись</value>
   </data>
   <data name="Distribution_SelectKeywordTooltip" xml:space="preserve">
     <value>Выберите существующее ключевое слово или введите новый EditorID для виртуальных ключевых слов</value>
@@ -845,5 +860,20 @@
   </data>
   <data name="LeveledList_SlotConflictTooltip" xml:space="preserve">
     <value>Использует тот же biped-слот, что и другой предмет — при включённом «Использовать все» будет надет только один из них.</value>
+  </data>
+  <data name="PatchNameCollision_Title" xml:space="preserve">
+    <value>Конфликт имени плагина</value>
+  </data>
+  <data name="PatchNameCollision_Header" xml:space="preserve">
+    <value>⚠️ Это имя конфликтует с существующим плагином</value>
+  </data>
+  <data name="PatchNameCollision_Message" xml:space="preserve">
+    <value>«{0}» уже есть в вашем порядке загрузки. С таким именем при создании патча существующие данные могут быть перезаписаны. Рекомендуется выбрать уникальное имя.</value>
+  </data>
+  <data name="PatchNameCollision_Revert" xml:space="preserve">
+    <value>Выбрать другое имя</value>
+  </data>
+  <data name="PatchNameCollision_KeepName" xml:space="preserve">
+    <value>Оставить это имя</value>
   </data>
 </root>
